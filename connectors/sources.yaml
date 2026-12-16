@@ -1,0 +1,6 @@
+sources:
+ - name: supplier_stock
+   type: csv
+   path: data/supplier_stock.csv
+   table: stock
+   interval_seconds: 30
