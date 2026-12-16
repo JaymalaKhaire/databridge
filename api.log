@@ -7,6 +7,7 @@ INFO:     127.0.0.1:32810 - "POST /orders HTTP/1.1" 422 Unprocessable Content
 INFO:     127.0.0.1:48670 - "POST /orders HTTP/1.1" 422 Unprocessable Content
 INFO:     127.0.0.1:39710 - "POST /orders HTTP/1.1" 422 Unprocessable Content
 <<<<<<< HEAD
+<<<<<<< HEAD
 INFO:     127.0.0.1:48604 - "POST /orders HTTP/1.1" 200 OK
 INFO:     127.0.0.1:46604 - "POST /orders HTTP/1.1" 200 OK
 INFO:     127.0.0.1:59836 - "POST /orders HTTP/1.1" 200 OK
@@ -21,3 +22,6 @@ INFO:     127.0.0.1:59910 - "POST /orders HTTP/1.1" 200 OK
 INFO:     127.0.0.1:59916 - "POST /orders HTTP/1.1" 200 OK
 =======
 >>>>>>> 3b1af9c (FastAPI pushconnector)
+=======
+INFO:     127.0.0.1:48604 - "POST /orders HTTP/1.1" 200 OK
+>>>>>>> 3cdd387 (miniio data lake and kafka to parqute writer)
