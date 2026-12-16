@@ -1,6 +1,0 @@
-line 1
-<<<<<<< HEAD
-from main
-=======
-from A
->>>>>>> 4c4aa08 (practice: change on A)
